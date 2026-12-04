@@ -1,0 +1,15 @@
+insert into GENRE (id, genre_watch) values (1, 'Horror|Thriller');
+insert into GENRE (id, genre_watch) values (2, 'Comedy');
+insert into GENRE (id, genre_watch) values (3, 'Comedy|Drama');
+insert into GENRE (id, genre_watch) values (4, '(no genres listed)');
+insert into GENRE (id, genre_watch) values (5, 'Comedy|Musical|Romance');
+insert into GENRE (id, genre_watch) values (6, 'Comedy|Horror');
+insert into GENRE (id, genre_watch) values (7, 'Drama');
+insert into GENRE (id, genre_watch) values (8, 'Documentary|Horror|War');
+insert into GENRE (id, genre_watch) values (9, 'Crime|Drama');
+insert into GENRE (id, genre_watch) values (10, 'Comedy');
+insert into GENRE (id, genre_watch) values (11, 'Drama');
+insert into GENRE (id, genre_watch) values (12, 'Drama|Romance');
+insert into GENRE (id, genre_watch) values (13, 'Comedy');
+insert into GENRE (id, genre_watch) values (14, 'Adventure|Drama');
+insert into GENRE (id, genre_watch) values (15, 'Horror');

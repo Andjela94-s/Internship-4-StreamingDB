@@ -1,0 +1,10 @@
+insert into TITLE_GENRE (id_title, id_genre) values (1001, 12);
+insert into TITLE_GENRE (id_title, id_genre) values (1002, 11);
+insert into TITLE_GENRE (id_title, id_genre) values (1003, 8);
+insert into TITLE_GENRE (id_title, id_genre) values (1004, 12);
+insert into TITLE_GENRE (id_title, id_genre) values (1005, 7);
+insert into TITLE_GENRE (id_title, id_genre) values (1006, 6);
+insert into TITLE_GENRE (id_title, id_genre) values (1007, 2);
+insert into TITLE_GENRE (id_title, id_genre) values (1008, 12);
+insert into TITLE_GENRE (id_title, id_genre) values (1009, 8);
+insert into TITLE_GENRE (id_title, id_genre) values (1010, 4);
